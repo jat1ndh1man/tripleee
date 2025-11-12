@@ -348,7 +348,7 @@ export default function ChatScreen() {
         </TouchableOpacity>
 
         <View style={styles.headerActions}>
-          <TouchableOpacity 
+          {/* <TouchableOpacity 
             style={styles.headerActionButton}
             onPress={() => {
               if (Platform.OS !== 'web') {
@@ -367,7 +367,7 @@ export default function ChatScreen() {
             }}
           >
             <Ionicons name="ellipsis-vertical" size={22} color="#6b7280" />
-          </TouchableOpacity>
+          </TouchableOpacity> */}
         </View>
       </LinearGradient>
 

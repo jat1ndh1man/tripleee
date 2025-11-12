@@ -106,7 +106,7 @@ export default function TabLayout() {
             <View style={styles.iconContainer}>
               {focused && (
                 <LinearGradient
-                  colors={['#8b5cf6', '#6d28d9']}
+                  colors={['#1db584', '#16a085']}
                   style={styles.activeBackground}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -130,7 +130,7 @@ export default function TabLayout() {
             <View style={styles.iconContainer}>
               {focused && (
                 <LinearGradient
-                  colors={['#f59e0b', '#d97706']}
+                  colors={['#1db584', '#16a085']}
                   style={styles.activeBackground}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -154,7 +154,7 @@ export default function TabLayout() {
             <View style={styles.iconContainer}>
               {focused && (
                 <LinearGradient
-                  colors={['#ef4444', '#dc2626']}
+                  colors={['#1db584', '#16a085']}
                   style={styles.activeBackground}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -178,7 +178,7 @@ export default function TabLayout() {
             <View style={styles.iconContainer}>
               {focused && (
                 <LinearGradient
-                  colors={['#06b6d4', '#0891b2']}
+                  colors={['#1db584', '#16a085']}
                   style={styles.activeBackground}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}

@@ -70,15 +70,22 @@ export default function MatchesScreen() {
     setActiveTab(tab);
   };
 
-  const formatTime = (timestamp: string) => {
-    const date = new Date(timestamp);
-    const now = new Date();
-    const diffInHours = Math.floor((now.getTime() - date.getTime()) / (1000 * 60 * 60));
+const formatTime = (timestamp: string) => {
+  const date = new Date(timestamp);
+  if (isNaN(date.getTime())) return "Invalid date";
 
-    if (diffInHours < 1) return 'Just now';
-    if (diffInHours < 24) return `${diffInHours}h ago`;
-    return `${Math.floor(diffInHours / 24)}d ago`;
-  };
+  const now = new Date();
+  const diffInMs = now.getTime() - date.getTime();
+  const diffInMinutes = Math.floor(diffInMs / (1000 * 60));
+  const diffInHours = Math.floor(diffInMinutes / 60);
+  const diffInDays = Math.floor(diffInHours / 24);
+
+  if (diffInMinutes < 1) return "Just now";
+  if (diffInMinutes < 60) return `${diffInMinutes}m ago`;
+  if (diffInHours < 24) return `${diffInHours}h ago`;
+  return `${diffInDays}d ago`;
+};
+
 
   const getStatusColor = (status: string) => {
     switch (status) {
@@ -99,7 +106,7 @@ export default function MatchesScreen() {
     return (
       <View style={styles.loadingContainer}>
         <LinearGradient
-          colors={['#ef4444', '#dc2626', '#b91c1c']}
+          colors={["#0f766e", "#1db584", "#14b8a6"]}
           style={styles.loadingGradient}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
@@ -117,7 +124,7 @@ export default function MatchesScreen() {
     <View style={styles.container}>
       {/* Hero Header with Gradient */}
       <LinearGradient
-        colors={['#ef4444', '#dc2626', '#b91c1c']}
+        colors={["#0f766e", "#1db584", "#14b8a6"]}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
         style={styles.heroSection}
@@ -125,7 +132,7 @@ export default function MatchesScreen() {
         <Animated.View entering={FadeInDown.duration(600)} style={styles.header}>
           <View style={styles.headerTop}>
             <View style={styles.headerTextContainer}>
-              <Text style={styles.title}>Matches ❤️</Text>
+              <Text style={styles.title}>Matches </Text>
               <Text style={styles.subtitle}>Connect with your travel companions</Text>
             </View>
             <TouchableOpacity
@@ -182,7 +189,7 @@ export default function MatchesScreen() {
             >
               {activeTab === 'matches' && (
                 <LinearGradient
-                  colors={['#ef4444', '#dc2626']}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -205,7 +212,7 @@ export default function MatchesScreen() {
             >
               {activeTab === 'likes' && (
                 <LinearGradient
-                  colors={['#ef4444', '#dc2626']}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}

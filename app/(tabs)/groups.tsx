@@ -147,7 +147,7 @@ export default function GroupsScreen() {
     return (
       <View style={styles.loadingContainer}>
         <LinearGradient
-          colors={['#f59e0b', '#d97706', '#b45309']}
+          colors={["#0f766e", "#1db584", "#14b8a6"]}
           style={styles.loadingGradient}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
@@ -165,7 +165,7 @@ export default function GroupsScreen() {
     <View style={styles.container}>
       {/* Hero Header with Gradient */}
       <LinearGradient
-        colors={['#f59e0b', '#d97706', '#b45309']}
+        colors={["#0f766e", "#1db584", "#14b8a6"]}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
         style={styles.heroSection}
@@ -173,7 +173,7 @@ export default function GroupsScreen() {
         <Animated.View entering={FadeInDown.duration(600)} style={styles.header}>
           <View style={styles.headerTop}>
             <View style={styles.headerTextContainer}>
-              <Text style={styles.title}>Groups 👥</Text>
+              <Text style={styles.title}>Groups </Text>
               <Text style={styles.subtitle}>Connect with fellow travelers</Text>
             </View>
             <TouchableOpacity
@@ -233,7 +233,7 @@ export default function GroupsScreen() {
             >
               {activeTab === 'discover' && (
                 <LinearGradient
-                  colors={['#f59e0b', '#d97706']}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -256,7 +256,7 @@ export default function GroupsScreen() {
             >
               {activeTab === 'myGroups' && (
                 <LinearGradient
-                  colors={['#f59e0b', '#d97706']}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -343,7 +343,7 @@ export default function GroupsScreen() {
               >
                 <View style={styles.emptyIconContainer}>
                   <LinearGradient
-                    colors={['#f59e0b', '#d97706']}
+                    colors={['#1db584', '#16a085']}
                     style={styles.emptyIconGradient}
                   >
                     <Ionicons name="people-outline" size={48} color="#fff" />
@@ -631,7 +631,7 @@ function CreateGroupModal({
         <View style={styles.modalContent}>
           {/* Modal Header with Gradient */}
           <LinearGradient
-            colors={['#f59e0b', '#d97706']}
+            colors={['#1db584', '#16a085']}
             style={styles.modalHeader}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
@@ -690,7 +690,7 @@ function CreateGroupModal({
                   >
                     {formData.group_type === type && (
                       <LinearGradient
-                        colors={['#f59e0b', '#d97706']}
+                        colors={['#1db584', '#16a085']}
                         style={styles.typeOptionGradient}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 1 }}
@@ -753,7 +753,7 @@ function CreateGroupModal({
               activeOpacity={0.9}
             >
               <LinearGradient
-                colors={['#f59e0b', '#d97706']}
+                colors={['#1db584', '#16a085']}
                 style={styles.createModalButton}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 1 }}
@@ -955,8 +955,8 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   typeFilter: {
-    paddingHorizontal: 20,
-    paddingVertical: 10,
+    paddingHorizontal: 16,
+    paddingVertical: 6,
     borderRadius: 20,
     backgroundColor: '#fff',
     borderWidth: 1,

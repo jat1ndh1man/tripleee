@@ -247,7 +247,7 @@ export default function GroupDetailScreen() {
         </TouchableOpacity>
 
         <View style={styles.headerActions}>
-          <TouchableOpacity
+          {/* <TouchableOpacity
             style={styles.headerActionButton}
             onPress={() => {
               if (Platform.OS !== 'web') {
@@ -266,7 +266,7 @@ export default function GroupDetailScreen() {
             }}
           >
             <Ionicons name="ellipsis-vertical" size={22} color="#6b7280" />
-          </TouchableOpacity>
+          </TouchableOpacity> */}
         </View>
       </LinearGradient>
 

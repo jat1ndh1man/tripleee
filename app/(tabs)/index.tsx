@@ -380,7 +380,7 @@ export default function DashboardScreen() {
                 icon="heart"
                 value={stats.matches}
                 label="Matches"
-                color="#ef4444"
+                color="#25967fff"
                 gradient={["#ef4444", "#dc2626"]}
                 delay={800}
               />

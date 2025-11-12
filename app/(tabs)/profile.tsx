@@ -158,7 +158,7 @@ export default function ProfileScreen() {
             Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning);
           }
           await supabase.auth.signOut();
-          router.replace('/');
+          router.replace('/(auth)/login');
         },
       },
     ]);
@@ -200,7 +200,7 @@ export default function ProfileScreen() {
     return (
       <View style={styles.loadingContainer}>
         <LinearGradient
-          colors={["#06b6d4", "#0891b2", "#0e7490"]}
+          colors={["#0f766e", "#1db584", "#14b8a6"]}
           style={styles.loadingGradient}
           start={{ x: 0, y: 0 }}
           end={{ x: 1, y: 1 }}
@@ -234,7 +234,7 @@ export default function ProfileScreen() {
     <View style={styles.container}>
       {/* Hero Header with Gradient */}
       <LinearGradient
-        colors={["#06b6d4", "#0891b2", "#0e7490"]}
+        colors={["#0f766e", "#1db584", "#14b8a6"]}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
         style={styles.heroSection}
@@ -262,7 +262,7 @@ export default function ProfileScreen() {
                 </LinearGradient>
               )}
               <View style={styles.cameraButtonContainer}>
-                <LinearGradient colors={["#06b6d4", "#0891b2"]} style={styles.cameraButton}>
+                <LinearGradient colors={["#0f766e", "#14b8a6"]} style={styles.cameraButton}>
                   <Ionicons name="camera" size={18} color="#fff" />
                 </LinearGradient>
               </View>
@@ -324,7 +324,7 @@ export default function ProfileScreen() {
             activeOpacity={0.9}
           >
             <LinearGradient
-              colors={["#06b6d4", "#0891b2"]}
+              colors={["#0f766e", "#1db584", "#14b8a6"]}
               style={styles.editButton}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
@@ -377,7 +377,7 @@ export default function ProfileScreen() {
             >
               {activeTab === 'overview' && (
                 <LinearGradient
-                  colors={["#06b6d4", "#0891b2"]}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
@@ -400,7 +400,7 @@ export default function ProfileScreen() {
             >
               {activeTab === 'settings' && (
                 <LinearGradient
-                  colors={["#06b6d4", "#0891b2"]}
+                  colors={["#0f766e", "#1db584", "#14b8a6"]}
                   style={styles.activeTabGradient}
                   start={{ x: 0, y: 0 }}
                   end={{ x: 1, y: 1 }}
